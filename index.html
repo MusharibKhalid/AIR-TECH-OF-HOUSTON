@@ -1,0 +1,1555 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Air Tech of Houston | Heating, Cooling, Plumbing & Electrical Since 1985</title>
+  <meta name="description" content="Air Tech of Houston has proudly served Greater Houston since 1985 with 24/7 Air Conditioning, Heating, Plumbing, Electrical, and Generator services across 6 locations." />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 Free Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              DEFAULT: '#0B1F3A',
+              light: '#132F55',
+              dark: '#071426'
+            },
+            brandOrange: {
+              DEFAULT: '#F26522',
+              hover: '#D95416',
+              soft: '#FFF4EE'
+            },
+            lightGrey: '#F4F6F9',
+            slateText: '#334155'
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #334155;
+      background-color: #FFFFFF;
+      overflow-x: hidden;
+    }
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+    }
+    /* Dropdown hover & focus transitions */
+    .nav-group:hover .mega-menu,
+    .nav-group:focus-within .mega-menu {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+    .mega-menu {
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(8px);
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    /* Smooth card lift */
+    .service-card {
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 30px -10px rgba(11, 31, 58, 0.12);
+      border-color: #F26522;
+    }
+    /* Fade-in for routed views */
+    .view-enter {
+      animation: fadeInUp 0.28s ease-out;
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    /* Custom scrollbar for mega menu */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #F4F6F9; }
+    ::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #94A3B8; }
+  </style>
+</head>
+<body class="antialiased selection:bg-brandOrange selection:text-white">
+
+  <!-- ==================== TOP UTILITY BAR ==================== -->
+  <div class="bg-navy-dark text-slate-200 text-xs sm:text-sm border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-10 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-3 truncate">
+        <span class="inline-flex items-center gap-1.5 font-medium text-white">
+          <i class="fa-solid fa-shield-halved text-brandOrange"></i>
+          Serving Greater Houston Since 1985
+        </span>
+        <span class="hidden sm:inline text-white/30">•</span>
+        <span class="hidden sm:inline-flex items-center gap-1.5 text-slate-300">
+          <i class="fa-solid fa-clock text-brandOrange"></i>
+          24/7 Emergency Service Available
+        </span>
+      </div>
+
+      <!-- Location Phone Selector Dropdown -->
+      <div class="relative nav-group flex items-center shrink-0">
+        <button type="button" class="flex items-center gap-2 text-white hover:text-brandOrange transition font-semibold py-1" aria-label="Select Location Phone Number">
+          <i class="fa-solid fa-phone-volume text-brandOrange"></i>
+          <span class="hidden md:inline">Call Houston:</span>
+          <span>(832) 699-4685</span>
+          <i class="fa-solid fa-chevron-down text-[10px] opacity-75"></i>
+        </button>
+        <div class="mega-menu absolute right-0 top-full mt-0 w-64 bg-white text-navy rounded-xl shadow-2xl border border-slate-200 p-2 z-50">
+          <p class="px-3 py-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-400">6 Greater Houston Locations</p>
+          <a href="tel:8326994685" class="flex items-center justify-between px-3 py-2 rounded-lg hover:bg-lightGrey text-sm transition">
+            <span class="font-semibold">Houston (Main)</span>
+            <span class="text-brandOrange font-bold">(832) 699-4685</span>
+          </a>
+          <a href="tel:9362253417" class="flex items-center justify-between px-3 py-2 rounded-lg hover:bg-lightGrey text-sm transition">
+            <span class="font-semibold">Conroe</span>
+            <span class="text-brandOrange font-bold">(936) 225-3417</span>
+          </a>
+          <a href="tel:7133664237" class="flex items-center justify-between px-3 py-2 rounded-lg hover:bg-lightGrey text-sm transition">
+            <span class="font-semibold">The Woodlands</span>
+            <span class="text-brandOrange font-bold">(713) 366-4237</span>
+          </a>
+          <a href="tel:3462096112" class="flex items-center justify-between px-3 py-2 rounded-lg hover:bg-lightGrey text-sm transition">
+            <span class="font-semibold">Humble</span>
+            <span class="text-brandOrange font-bold">(346) 209-6112</span>
+          </a>
+          <a href="tel:2812010545" class="flex items-center justify-between px-3 py-2 rounded-lg hover:bg-lightGrey text-sm transition">
+            <span class="font-semibold">Katy</span>
+            <span class="text-brandOrange font-bold">(281) 201-0545</span>
+          </a>
+          <a href="tel:2819443759" class="flex items-center justify-between px-3 py-2 rounded-lg hover:bg-lightGrey text-sm transition">
+            <span class="font-semibold">Pasadena</span>
+            <span class="text-brandOrange font-bold">(281) 944-3759</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== STICKY MAIN HEADER ==================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 gap-4">
+
+        <!-- Brand Logo -->
+        <a href="#/" class="flex items-center gap-3 shrink-0 group" aria-label="Air Tech of Houston Home">
+          <!-- Crisp Inline SVG Logo Mark -->
+          <svg class="w-11 h-11 shrink-0" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="48" height="48" rx="10" fill="#0B1F3A"/>
+            <path d="M12 31L24 12L36 31H29.5L24 22L18.5 31H12Z" fill="#FFFFFF"/>
+            <path d="M16 35.5C18.5 33.2 21.3 32.5 24 32.5C26.7 32.5 29.5 33.2 32 35.5" stroke="#F26522" stroke-width="3.5" stroke-linecap="round"/>
+            <circle cx="24" cy="24" r="2.2" fill="#F26522"/>
+          </svg>
+          <div class="leading-tight">
+            <div class="font-display font-extrabold text-xl tracking-tight text-navy group-hover:text-navy-light transition">
+              AIR TECH
+            </div>
+            <div class="text-[11px] font-bold tracking-[0.16em] uppercase text-brandOrange">
+              OF HOUSTON • EST. 1985
+            </div>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-1 xl:gap-2" aria-label="Primary Navigation">
+          <!-- Air Conditioning Dropdown -->
+          <div class="relative nav-group">
+            <a href="#/air-conditioning/air-conditioning" class="flex items-center gap-1 px-3 py-2 text-sm font-semibold text-navy hover:text-brandOrange rounded-lg transition">
+              AC <i class="fa-solid fa-chevron-down text-[10px] opacity-60"></i>
+            </a>
+            <div class="mega-menu absolute left-0 top-full pt-2 w-72 z-50">
+              <div id="nav-ac-list" class="bg-white rounded-xl shadow-2xl border border-slate-200 p-3 grid gap-1"></div>
+            </div>
+          </div>
+
+          <!-- Heating Dropdown -->
+          <div class="relative nav-group">
+            <a href="#/heating/heating" class="flex items-center gap-1 px-3 py-2 text-sm font-semibold text-navy hover:text-brandOrange rounded-lg transition">
+              Heating <i class="fa-solid fa-chevron-down text-[10px] opacity-60"></i>
+            </a>
+            <div class="mega-menu absolute left-0 top-full pt-2 w-64 z-50">
+              <div id="nav-heating-list" class="bg-white rounded-xl shadow-2xl border border-slate-200 p-3 grid gap-1"></div>
+            </div>
+          </div>
+
+          <!-- Plumbing Mega Dropdown -->
+          <div class="relative nav-group">
+            <a href="#/plumbing/plumbing" class="flex items-center gap-1 px-3 py-2 text-sm font-semibold text-navy hover:text-brandOrange rounded-lg transition">
+              Plumbing <i class="fa-solid fa-chevron-down text-[10px] opacity-60"></i>
+            </a>
+            <div class="mega-menu absolute -left-16 top-full pt-2 w-[480px] z-50">
+              <div id="nav-plumbing-list" class="bg-white rounded-xl shadow-2xl border border-slate-200 p-4 grid grid-cols-2 gap-1"></div>
+            </div>
+          </div>
+
+          <!-- Electrical Dropdown -->
+          <div class="relative nav-group">
+            <a href="#/electrical/electrical" class="flex items-center gap-1 px-3 py-2 text-sm font-semibold text-navy hover:text-brandOrange rounded-lg transition">
+              Electrical <i class="fa-solid fa-chevron-down text-[10px] opacity-60"></i>
+            </a>
+            <div class="mega-menu absolute -left-12 top-full pt-2 w-[380px] z-50">
+              <div id="nav-electrical-list" class="bg-white rounded-xl shadow-2xl border border-slate-200 p-3 grid grid-cols-2 gap-1"></div>
+            </div>
+          </div>
+
+          <!-- Generators Direct Link -->
+          <a href="#/generators/generators" class="px-3 py-2 text-sm font-semibold text-navy hover:text-brandOrange rounded-lg transition">
+            Generators
+          </a>
+
+          <!-- Locations Dropdown -->
+          <div class="relative nav-group">
+            <a href="#/locations/houston" class="flex items-center gap-1 px-3 py-2 text-sm font-semibold text-navy hover:text-brandOrange rounded-lg transition">
+              Locations <i class="fa-solid fa-chevron-down text-[10px] opacity-60"></i>
+            </a>
+            <div class="mega-menu absolute right-0 top-full pt-2 w-64 z-50">
+              <div id="nav-locations-list" class="bg-white rounded-xl shadow-2xl border border-slate-200 p-3 grid gap-1"></div>
+            </div>
+          </div>
+
+          <!-- More Dropdown -->
+          <div class="relative nav-group">
+            <button type="button" class="flex items-center gap-1 px-3 py-2 text-sm font-semibold text-navy hover:text-brandOrange rounded-lg transition">
+              More <i class="fa-solid fa-chevron-down text-[10px] opacity-60"></i>
+            </button>
+            <div class="mega-menu absolute right-0 top-full pt-2 w-52 z-50">
+              <div class="bg-white rounded-xl shadow-2xl border border-slate-200 p-2 grid gap-1">
+                <a href="#/special-offers" class="px-3 py-2 rounded-lg text-sm font-medium text-navy hover:bg-lightGrey hover:text-brandOrange transition flex items-center gap-2"><i class="fa-solid fa-tag text-brandOrange w-4"></i> Special Offers</a>
+                <a href="#/blog" class="px-3 py-2 rounded-lg text-sm font-medium text-navy hover:bg-lightGrey hover:text-brandOrange transition flex items-center gap-2"><i class="fa-solid fa-newspaper text-brandOrange w-4"></i> Blog & Tips</a>
+                <a href="#/about" class="px-3 py-2 rounded-lg text-sm font-medium text-navy hover:bg-lightGrey hover:text-brandOrange transition flex items-center gap-2"><i class="fa-solid fa-building text-brandOrange w-4"></i> About Us</a>
+                <a href="#/contact" class="px-3 py-2 rounded-lg text-sm font-medium text-navy hover:bg-lightGrey hover:text-brandOrange transition flex items-center gap-2"><i class="fa-solid fa-envelope text-brandOrange w-4"></i> Contact & Book</a>
+              </div>
+            </div>
+          </div>
+        </nav>
+
+        <!-- Header Right Actions -->
+        <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+          <!-- Search Trigger -->
+          <button type="button" id="openSearchBtn" class="p-2.5 rounded-lg text-navy hover:bg-lightGrey hover:text-brandOrange transition" aria-label="Search services and locations">
+            <i class="fa-solid fa-magnifying-glass text-lg"></i>
+          </button>
+
+          <!-- Request Service CTA -->
+          <a href="#/contact" class="hidden sm:inline-flex items-center gap-2 bg-brandOrange hover:bg-brandOrange-hover text-white font-bold text-sm px-5 py-2.5 rounded-lg shadow-md shadow-brandOrange/20 transition">
+            <span>Request Service</span>
+            <i class="fa-solid fa-arrow-right text-xs"></i>
+          </a>
+
+          <!-- Mobile Hamburger -->
+          <button type="button" id="mobileMenuBtn" class="lg:hidden p-2.5 rounded-lg text-navy hover:bg-lightGrey transition" aria-label="Toggle mobile menu">
+            <i class="fa-solid fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-slate-200 bg-white max-h-[82vh] overflow-y-auto shadow-xl">
+      <div class="px-4 py-4 space-y-2" id="mobileMenuContent"></div>
+    </div>
+  </header>
+
+  <!-- ==================== REAL-TIME SEARCH MODAL ==================== -->
+  <div id="searchModal" class="hidden fixed inset-0 z-50 bg-navy/70 backdrop-blur-sm flex items-start justify-center pt-16 px-4">
+    <div class="bg-white w-full max-w-2xl rounded-2xl shadow-2xl border border-slate-200 overflow-hidden">
+      <div class="flex items-center gap-3 px-5 py-4 border-b border-slate-200">
+        <i class="fa-solid fa-magnifying-glass text-brandOrange text-lg"></i>
+        <input id="searchInput" type="text" placeholder="Search AC repair, tankless water heaters, Katy, EV chargers, blog..." class="w-full text-base text-navy placeholder-slate-400 focus:outline-none" autocomplete="off" />
+        <button type="button" id="closeSearchBtn" class="text-slate-400 hover:text-navy p-1.5 rounded-lg" aria-label="Close search">
+          <i class="fa-solid fa-xmark text-xl"></i>
+        </button>
+      </div>
+      <div id="searchResults" class="max-h-96 overflow-y-auto p-3 space-y-1"></div>
+    </div>
+  </div>
+
+  <!-- ==================== MAIN DYNAMIC APP CONTAINER ==================== -->
+  <main id="app" class="min-h-[65vh]"></main>
+
+  <!-- ==================== CORPORATE FOOTER ==================== -->
+  <footer class="bg-navy text-slate-300 pt-16 pb-10 border-t-4 border-brandOrange">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-white/10">
+
+        <!-- Brand & Main Contact -->
+        <div class="lg:col-span-2 space-y-5">
+          <a href="#/" class="inline-flex items-center gap-3">
+            <svg class="w-10 h-10" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="48" height="48" rx="10" fill="#132F55"/>
+              <path d="M12 31L24 12L36 31H29.5L24 22L18.5 31H12Z" fill="#FFFFFF"/>
+              <path d="M16 35.5C18.5 33.2 21.3 32.5 24 32.5C26.7 32.5 29.5 33.2 32 35.5" stroke="#F26522" stroke-width="3.5" stroke-linecap="round"/>
+            </svg>
+            <div>
+              <div class="font-display font-extrabold text-xl text-white tracking-tight">AIR TECH</div>
+              <div class="text-[11px] font-bold tracking-[0.16em] text-brandOrange uppercase">OF HOUSTON • EST. 1985</div>
+            </div>
+          </a>
+          <p class="text-sm text-slate-300 leading-relaxed max-w-md">
+            Delivering dependable heating, air conditioning, plumbing, electrical, and whole-home generator services across Greater Houston since 1985. Licensed, insured, and available 24/7 for emergency repairs.
+          </p>
+          <div class="grid grid-cols-2 gap-x-4 gap-y-2 text-sm pt-1" id="footerLocations"></div>
+        </div>
+
+        <!-- Cooling & Heating Sitemap -->
+        <div>
+          <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">HVAC & Generators</h4>
+          <ul class="space-y-2 text-sm" id="footerHvacLinks"></ul>
+        </div>
+
+        <!-- Plumbing Sitemap -->
+        <div>
+          <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Plumbing Services</h4>
+          <ul class="space-y-2 text-sm" id="footerPlumbingLinks"></ul>
+        </div>
+
+        <!-- Electrical & Company Sitemap -->
+        <div>
+          <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Electrical & More</h4>
+          <ul class="space-y-2 text-sm" id="footerElectricalLinks"></ul>
+        </div>
+      </div>
+
+      <!-- Redesign Notice & Bottom Bar -->
+      <div class="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <div class="text-center md:text-left space-y-1">
+          <p class="text-slate-300 font-medium">&copy; <span id="year"></span> Air Tech of Houston. All rights reserved.</p>
+          <p class="inline-flex items-center gap-1.5 text-amber-300/90 bg-white/5 px-3 py-1 rounded-full border border-white/10">
+            <i class="fa-solid fa-circle-info"></i>
+            Redesign Demonstration — Form submissions are simulated locally and not sent to Air Tech of Houston's live systems.
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-4">
+          <a href="#/special-offers" class="hover:text-white transition">Special Offers</a>
+          <a href="#/blog" class="hover:text-white transition">Blog</a>
+          <a href="#/about" class="hover:text-white transition">About</a>
+          <a href="#/contact" class="hover:text-white transition">Request Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING MOBILE CALL BUTTON ==================== -->
+  <a href="tel:8326994685" class="md:hidden fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 bg-brandOrange hover:bg-brandOrange-hover text-white font-bold text-sm px-5 py-3.5 rounded-full shadow-2xl shadow-navy/40 border-2 border-white">
+    <i class="fa-solid fa-phone-volume animate-pulse"></i>
+    <span>Call Now</span>
+  </a>
+
+  <!-- ==================== DEMO SUBMISSION MODAL / TOAST ==================== -->
+  <div id="demoModal" class="hidden fixed inset-0 z-50 bg-navy/70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl shadow-2xl max-w-md w-full p-6 sm:p-8 text-center border border-slate-200">
+      <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto mb-4 text-3xl">
+        <i class="fa-solid fa-circle-check"></i>
+      </div>
+      <h3 class="text-xl font-bold text-navy mb-2">Service Request Received (Demo)</h3>
+      <p id="demoModalMessage" class="text-sm text-slate-600 leading-relaxed mb-4"></p>
+      <p class="text-xs bg-amber-50 text-amber-800 border border-amber-200 rounded-lg p-3 mb-6">
+        <strong>Redesign Demonstration:</strong> Form submissions are simulated locally and not sent to Air Tech of Houston's live systems.
+      </p>
+      <button type="button" id="closeDemoModal" class="w-full bg-navy hover:bg-navy-light text-white font-bold py-3 rounded-lg transition">
+        Done
+      </button>
+    </div>
+  </div>
+
+  <!-- ==================== APPLICATION DATA & ROUTER SCRIPT ==================== -->
+  <script>
+    // Reliable high-resolution real Unsplash photography
+    const PHOTOS = {
+      heroHvac: 'https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1800&q=85',
+      acUnit: 'https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=1200&q=80',
+      acTech: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80',
+      heating: 'https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=1200&q=80',
+      plumbing: 'https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?auto=format&fit=crop&w=1200&q=80',
+      plumbingPipe: 'https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80',
+      electrical: 'https://images.unsplash.com/photo-1621905252472-943afaa20e20?auto=format&fit=crop&w=1200&q=80',
+      evCharger: 'https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=1200&q=80',
+      generator: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80',
+      home: 'https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1200&q=80',
+      kitchen: 'https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1200&q=80',
+      bathroom: 'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=1200&q=80'
+    };
+
+    // Exact Business Locations
+    const LOCATIONS = [
+      { slug: 'houston', name: 'Houston', full: 'Houston, TX', phone: '(832) 699-4685', tel: '8326994685', badge: 'Main Headquarters', desc: 'Our flagship Greater Houston branch dispatching licensed HVAC, plumbing, electrical, and generator technicians 24/7 across central Houston and surrounding neighborhoods.' },
+      { slug: 'conroe', name: 'Conroe', full: 'Conroe, TX', phone: '(936) 225-3417', tel: '9362253417', badge: 'Montgomery County', desc: 'Dedicated Conroe service teams delivering rapid air conditioning repair, furnace care, plumbing solutions, and whole-home electrical protection.' },
+      { slug: 'the-woodlands', name: 'The Woodlands', full: 'The Woodlands, TX', phone: '(713) 366-4237', tel: '7133664237', badge: 'North Houston', desc: 'Trusted home-services specialists serving The Woodlands with high-efficiency cooling systems, indoor air quality upgrades, plumbing, and standby generators.' },
+      { slug: 'humble', name: 'Humble', full: 'Humble, TX', phone: '(346) 209-6112', tel: '3462096112', badge: 'Northeast Houston', desc: 'Fast, courteous technicians serving Humble, Kingwood, and Atascocita for emergency AC repairs, heating tune-ups, water heaters, and electrical panels.' },
+      { slug: 'katy', name: 'Katy', full: 'Katy, TX', phone: '(281) 201-0545', tel: '2812010545', badge: 'West Houston', desc: 'Comprehensive comfort and home infrastructure care for Katy homeowners—from seasonal HVAC tune-ups to tankless water heaters and EV chargers.' },
+      { slug: 'pasadena', name: 'Pasadena', full: 'Pasadena, TX', phone: '(281) 944-3759', tel: '2819443759', badge: 'Southeast Houston', desc: 'Reliable 24/7 cooling, heating, drain cleaning, gas line, and electrical repair services proudly serving Pasadena and the Bay Area.' }
+    ];
+
+    // Complete Service Catalog (All 35+ required pages preserved verbatim)
+    const SERVICE_CATEGORIES = [
+      {
+        id: 'air-conditioning',
+        title: 'Air Conditioning',
+        icon: 'fa-snowflake',
+        image: PHOTOS.acUnit,
+        tagline: 'Beat the Texas heat with fast, dependable cooling repair, installation, and maintenance.',
+        items: [
+          { slug: 'air-conditioning', name: 'Air Conditioning', short: 'Complete residential & light commercial cooling solutions tailored for Houston humidity.' },
+          { slug: 'ac-emergency', name: 'AC Emergency', short: '24/7 rapid-response emergency air conditioning repairs when your home loses cooling.' },
+          { slug: 'ac-installation', name: 'AC Installation', short: 'Properly sized, energy-efficient central air conditioning replacement and installation.' },
+          { slug: 'ac-repair', name: 'AC Repair', short: 'Accurate diagnostics and lasting repairs on all major AC brands and models.' },
+          { slug: 'ac-tune-up', name: 'AC Tune-Up', short: 'Seasonal preventative maintenance to boost efficiency, lower bills, and prevent breakdowns.' },
+          { slug: 'ductless-ac', name: 'Ductless AC', short: 'Quiet, zoned mini-split cooling systems ideal for additions, garages, and older homes.' },
+          { slug: 'indoor-air-quality', name: 'Indoor Air Quality', short: 'Air scrubbers, filtration, UV lights, and dehumidifiers for cleaner, healthier indoor air.' }
+        ]
+      },
+      {
+        id: 'heating',
+        title: 'Heating',
+        icon: 'fa-fire-flame-curved',
+        image: PHOTOS.heating,
+        tagline: 'Safe, reliable furnace and heating services to keep your family warm every winter.',
+        items: [
+          { slug: 'heating', name: 'Heating', short: 'Full-service residential heating installation, repair, and safety inspections.' },
+          { slug: 'heating-emergency', name: 'Heating Emergency', short: '24/7 emergency heating repairs during cold snaps and sudden system failures.' },
+          { slug: 'furnace-installation', name: 'Furnace Installation', short: 'High-efficiency gas and electric furnace installations backed by workmanship standards.' },
+          { slug: 'furnace-repair', name: 'Furnace Repair', short: 'Troubleshooting ignition issues, blower motors, thermostats, and heat exchangers.' },
+          { slug: 'furnace-tune-up', name: 'Furnace Tune-Up', short: 'Thorough safety checks, carbon monoxide testing, and heating performance tuning.' }
+        ]
+      },
+      {
+        id: 'plumbing',
+        title: 'Plumbing',
+        icon: 'fa-faucet-drip',
+        image: PHOTOS.plumbing,
+        tagline: 'Licensed Houston plumbers ready for leaks, drains, water heaters, sewer, and gas lines.',
+        items: [
+          { slug: 'plumbing', name: 'Plumbing', short: 'Trusted residential and commercial plumbing services across Greater Houston.' },
+          { slug: 'emergency-plumbing', name: 'Emergency Plumbing', short: 'Immediate 24/7 dispatch for burst pipes, major leaks, and sewer backups.' },
+          { slug: 'drain-cleaning', name: 'Drain Cleaning', short: 'Professional clearing of stubborn kitchen, bathroom, and main line clogs.' },
+          { slug: 'plumbing-repairs', name: 'Plumbing Repairs', short: 'Fast repairs for faucets, valves, toilets, garbage disposals, and piping.' },
+          { slug: 'bathroom-plumbing', name: 'Bathroom Plumbing', short: 'Showers, tubs, sinks, toilets, and bathroom fixture upgrades done right.' },
+          { slug: 'kitchen-plumbing', name: 'Kitchen Plumbing', short: 'Sinks, faucets, disposals, ice-maker lines, and under-sink piping repairs.' },
+          { slug: 'water-heaters', name: 'Water Heaters', short: 'Traditional storage water heater repair, flushing, and energy-efficient replacement.' },
+          { slug: 'tankless-water-heaters', name: 'Tankless Water Heaters', short: 'On-demand endless hot water with space-saving tankless water heater systems.' },
+          { slug: 'water-leaks', name: 'Water Leaks', short: 'Precision leak detection and pipe repair to protect your home from water damage.' },
+          { slug: 'commercial-plumbing', name: 'Commercial Plumbing', short: 'Dependable plumbing maintenance and repairs for Houston businesses and offices.' },
+          { slug: 'sewer-lines', name: 'Sewer Lines', short: 'Video camera inspections, sewer line cleaning, repair, and trenchless options.' },
+          { slug: 'gas-lines', name: 'Gas Lines', short: 'Safe, code-compliant gas line testing, leak repair, and new appliance hookups.' },
+          { slug: 'water-softeners', name: 'Water Softeners', short: 'Whole-home water softening and filtration to reduce scale and improve water quality.' }
+        ]
+      },
+      {
+        id: 'electrical',
+        title: 'Electrical',
+        icon: 'fa-bolt',
+        image: PHOTOS.electrical,
+        tagline: 'Safe, code-compliant electrical inspections, panels, wiring, lighting, and EV chargers.',
+        items: [
+          { slug: 'electrical', name: 'Electrical', short: 'Licensed electricians handling repairs, upgrades, and safety inspections.' },
+          { slug: 'electrical-emergency', name: 'Electrical Emergency', short: 'Urgent 24/7 response for tripping breakers, power loss, and electrical hazards.' },
+          { slug: 'electrical-inspections', name: 'Electrical Inspections', short: 'Comprehensive safety evaluations for older homes, renovations, and homebuyers.' },
+          { slug: 'electrical-panels', name: 'Electrical Panels', short: 'Breaker panel upgrades, replacements, and capacity expansions for modern loads.' },
+          { slug: 'electrical-repairs', name: 'Electrical Repairs', short: 'Troubleshooting outlets, switches, circuits, GFCI protection, and faulty wiring.' },
+          { slug: 'lighting', name: 'Lighting', short: 'Indoor recessed lighting, exterior security lighting, and LED retrofit installations.' },
+          { slug: 'wiring-rewiring', name: 'Wiring & Rewiring', short: 'Whole-home rewiring, aluminum wiring remediation, and dedicated appliance circuits.' },
+          { slug: 'surge-protection', name: 'Surge Protection', short: 'Whole-home surge protectors defending appliances and electronics from power spikes.' },
+          { slug: 'ev-chargers', name: 'EV Chargers', short: 'Professional Level 2 home electric vehicle charger installation and load calculation.' }
+        ]
+      },
+      {
+        id: 'generators',
+        title: 'Generators',
+        icon: 'fa-car-battery',
+        image: PHOTOS.generator,
+        tagline: 'Keep your home powered automatically during Gulf Coast storms and grid outages.',
+        items: [
+          { slug: 'generators', name: 'Generators', short: 'Whole-home standby generator sizing, installation, transfer switches, and maintenance.' }
+        ]
+      }
+    ];
+
+    // Blog Posts
+    const BLOG_POSTS = [
+      {
+        slug: 'preparing-your-houston-ac-for-summer',
+        category: 'Air Conditioning',
+        date: 'May 14, 2026',
+        readTime: '5 min read',
+        image: PHOTOS.acTech,
+        title: 'How to Prepare Your Houston Air Conditioner Before Peak Summer Heat',
+        excerpt: 'Simple seasonal steps—from filter changes to professional tune-ups—help prevent unexpected mid-July breakdowns and keep energy bills manageable.',
+        content: [
+          'Greater Houston summers push residential cooling systems harder than almost anywhere else in the country. High outdoor temperatures combined with Gulf Coast humidity mean your AC often runs for extended cycles every day from May through September.',
+          'Scheduling a spring AC tune-up gives a licensed technician the chance to inspect refrigerant levels, clean condenser coils, test electrical capacitors, verify condensate drain line flow, and check thermostat calibration before the hottest weeks arrive.',
+          'Between professional visits, homeowners can help protect airflow by replacing standard air filters every 30 to 60 days, keeping at least two feet of clearance around the outdoor condenser unit, and watching for early warning signs such as weak airflow, warm air from vents, or unusual buzzing sounds.'
+        ]
+      },
+      {
+        slug: 'benefits-of-tankless-water-heaters',
+        category: 'Plumbing',
+        date: 'April 28, 2026',
+        readTime: '4 min read',
+        image: PHOTOS.plumbingPipe,
+        title: 'Is a Tankless Water Heater Right for Your Greater Houston Home?',
+        excerpt: 'Understand how on-demand tankless systems compare to traditional storage tanks in hot water supply, lifespan, space savings, and maintenance.',
+        content: [
+          'Traditional storage tank water heaters continuously heat 40 to 50 gallons of water around the clock. Tankless water heaters, by contrast, heat water only when you open a faucet or run an appliance.',
+          'For larger households or homes with soaking tubs, endless hot water and compact wall-mounted installation are major advantages. Tankless units also typically offer longer service lives when properly descaled and maintained annually.',
+          'Before upgrading, a licensed plumber evaluates your home’s gas line capacity (or electrical panel capacity for electric models), venting requirements, and peak hot water flow demand to size the right unit.'
+        ]
+      },
+      {
+        slug: 'when-to-upgrade-your-electrical-panel',
+        category: 'Electrical',
+        date: 'April 09, 2026',
+        readTime: '5 min read',
+        image: PHOTOS.electrical,
+        title: '5 Signs It Is Time to Upgrade Your Home’s Electrical Panel',
+        excerpt: 'Modern HVAC systems, EV chargers, and kitchen appliances demand more power than many older 100-amp electrical panels were built to handle.',
+        content: [
+          'If your breakers trip frequently when running the microwave and AC at the same time, your electrical panel may be operating near capacity.',
+          'Other common warning signs include flickering lights, warm or discolored panel covers, reliance on extension cords due to limited circuits, or planning major additions such as a Level 2 EV charger or whole-home standby generator.',
+          'A professional electrical inspection clarifies whether a panel upgrade or surge protection addition is the safest path forward for your home.'
+        ]
+      },
+      {
+        slug: 'whole-home-standby-generator-guide',
+        category: 'Generators',
+        date: 'March 22, 2026',
+        readTime: '6 min read',
+        image: PHOTOS.generator,
+        title: 'Standby Generators: Keeping Essential Systems Running During Storms',
+        excerpt: 'Learn how automatic transfer switches and proper load sizing keep Houston homes cool, illuminated, and safe during power outages.',
+        content: [
+          'Storm-related power outages are a familiar reality across Greater Houston. A permanently installed whole-home standby generator automatically detects an outage and restores electricity within seconds.',
+          'Because HVAC compressors, refrigerators, sump pumps, and medical equipment require careful electrical load planning, working with a licensed contractor who understands both electrical and gas line requirements ensures safe, reliable operation.',
+          'Routine annual maintenance—including oil changes, battery checks, and test runs—keeps your generator ready whenever you need it.'
+        ]
+      }
+    ];
+
+    // Helpers
+    function findCategory(catId) {
+      return SERVICE_CATEGORIES.find(c => c.id === catId);
+    }
+    function findService(catId, slug) {
+      const cat = findCategory(catId);
+      if (!cat) return null;
+      const item = cat.items.find(i => i.slug === slug);
+      return item ? { category: cat, item } : null;
+    }
+    function findLocation(slug) {
+      return LOCATIONS.find(l => l.slug === slug);
+    }
+    function findBlog(slug) {
+      return BLOG_POSTS.find(b => b.slug === slug);
+    }
+
+    // Build reusable Request Service form HTML
+    function renderServiceForm(preselectCategory = '', preselectLocation = '') {
+      const catOptions = SERVICE_CATEGORIES.map(c =>
+        `<option value="${c.title}" ${preselectCategory === c.title ? 'selected' : ''}>${c.title}</option>`
+      ).join('');
+      const locOptions = LOCATIONS.map(l =>
+        `<option value="${l.full}" ${preselectLocation === l.full ? 'selected' : ''}>${l.full} — ${l.phone}</option>`
+      ).join('');
+
+      return `
+        <form class="demo-service-form space-y-4" novalidate>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-navy mb-1.5">Full Name *</label>
+              <input name="name" type="text" required placeholder="John Smith" class="w-full px-4 py-3 rounded-lg border border-slate-300 bg-white text-sm text-navy focus:outline-none focus:ring-2 focus:ring-brandOrange focus:border-brandOrange" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-navy mb-1.5">Phone Number *</label>
+              <input name="phone" type="tel" required placeholder="(832) 555-0199" class="w-full px-4 py-3 rounded-lg border border-slate-300 bg-white text-sm text-navy focus:outline-none focus:ring-2 focus:ring-brandOrange focus:border-brandOrange" />
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-navy mb-1.5">Email Address *</label>
+              <input name="email" type="email" required placeholder="you@example.com" class="w-full px-4 py-3 rounded-lg border border-slate-300 bg-white text-sm text-navy focus:outline-none focus:ring-2 focus:ring-brandOrange focus:border-brandOrange" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-navy mb-1.5">Preferred Date</label>
+              <input name="date" type="date" class="w-full px-4 py-3 rounded-lg border border-slate-300 bg-white text-sm text-navy focus:outline-none focus:ring-2 focus:ring-brandOrange focus:border-brandOrange" />
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-navy mb-1.5">Service Needed *</label>
+              <select name="service" required class="w-full px-4 py-3 rounded-lg border border-slate-300 bg-white text-sm text-navy focus:outline-none focus:ring-2 focus:ring-brandOrange focus:border-brandOrange">
+                <option value="">Select a service...</option>
+                ${catOptions}
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-navy mb-1.5">Location *</label>
+              <select name="location" required class="w-full px-4 py-3 rounded-lg border border-slate-300 bg-white text-sm text-navy focus:outline-none focus:ring-2 focus:ring-brandOrange focus:border-brandOrange">
+                <option value="">Select nearest location...</option>
+                ${locOptions}
+              </select>
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-navy mb-1.5">How Can We Help?</label>
+            <textarea name="message" rows="3" placeholder="Briefly describe your heating, cooling, plumbing, electrical, or generator issue..." class="w-full px-4 py-3 rounded-lg border border-slate-300 bg-white text-sm text-navy focus:outline-none focus:ring-2 focus:ring-brandOrange focus:border-brandOrange"></textarea>
+          </div>
+          <button type="submit" class="w-full bg-brandOrange hover:bg-brandOrange-hover text-white font-bold py-3.5 px-6 rounded-lg shadow-lg shadow-brandOrange/25 transition flex items-center justify-center gap-2">
+            <span>Submit Service Request</span>
+            <i class="fa-solid fa-paper-plane text-sm"></i>
+          </button>
+          <p class="text-[11px] text-slate-500 flex items-start gap-2 pt-1">
+            <i class="fa-solid fa-circle-info text-brandOrange mt-0.5 shrink-0"></i>
+            <span>Redesign Demonstration — Form submissions are simulated locally and not sent to Air Tech of Houston's live systems.</span>
+          </p>
+        </form>
+      `;
+    }
+
+    // ==================== VIEWS ====================
+
+    function renderHomePage() {
+      document.title = 'Air Tech of Houston | Heating, Cooling, Plumbing & Electrical Since 1985';
+      return `
+        <div class="view-enter">
+          <!-- HERO SECTION -->
+          <section class="relative bg-navy overflow-hidden">
+            <img src="${PHOTOS.heroHvac}" alt="Professional HVAC technician servicing residential air conditioning unit in Houston" class="absolute inset-0 w-full h-full object-cover object-center opacity-35" />
+            <div class="absolute inset-0 bg-gradient-to-r from-navy via-navy/90 to-navy/55"></div>
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 lg:py-32">
+              <div class="max-w-3xl">
+                <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 text-white text-xs sm:text-sm font-semibold px-4 py-1.5 rounded-full mb-6">
+                  <span class="w-2 h-2 rounded-full bg-brandOrange"></span>
+                  Serving Greater Houston Since 1985 • 6 Local Branches
+                </div>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-[1.08] mb-6">
+                  Trusted Heating, Cooling, Plumbing & Electrical Experts.
+                </h1>
+                <p class="text-lg sm:text-xl text-slate-200 leading-relaxed mb-8 max-w-2xl">
+                  From 24/7 emergency AC repair to furnace installations, tankless water heaters, electrical panels, and standby generators—Air Tech of Houston delivers reliable craftsmanship across Greater Houston.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                  <a href="tel:8326994685" class="inline-flex items-center justify-center gap-2.5 bg-brandOrange hover:bg-brandOrange-hover text-white font-bold text-base px-8 py-4 rounded-xl shadow-xl shadow-brandOrange/25 transition">
+                    <i class="fa-solid fa-phone-volume"></i>
+                    <span>Call (832) 699-4685</span>
+                  </a>
+                  <a href="#/contact" class="inline-flex items-center justify-center gap-2.5 bg-white hover:bg-lightGrey text-navy font-bold text-base px-8 py-4 rounded-xl shadow-xl transition">
+                    <i class="fa-solid fa-calendar-check text-brandOrange"></i>
+                    <span>Request Service</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- TRUST & EXPERIENCE STRIP -->
+          <section class="bg-lightGrey border-b border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+              <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 text-center sm:text-left">
+                <div class="flex flex-col sm:flex-row items-center gap-3.5">
+                  <div class="w-12 h-12 rounded-xl bg-navy text-brandOrange flex items-center justify-center text-xl shrink-0"><i class="fa-solid fa-award"></i></div>
+                  <div><div class="font-display font-extrabold text-navy text-lg">Est. 1985</div><div class="text-xs text-slate-600 font-medium">Decades of Local Experience</div></div>
+                </div>
+                <div class="flex flex-col sm:flex-row items-center gap-3.5">
+                  <div class="w-12 h-12 rounded-xl bg-navy text-brandOrange flex items-center justify-center text-xl shrink-0"><i class="fa-solid fa-location-dot"></i></div>
+                  <div><div class="font-display font-extrabold text-navy text-lg">6 Locations</div><div class="text-xs text-slate-600 font-medium">Greater Houston Coverage</div></div>
+                </div>
+                <div class="flex flex-col sm:flex-row items-center gap-3.5">
+                  <div class="w-12 h-12 rounded-xl bg-navy text-brandOrange flex items-center justify-center text-xl shrink-0"><i class="fa-solid fa-clock"></i></div>
+                  <div><div class="font-display font-extrabold text-navy text-lg">24/7 Service</div><div class="text-xs text-slate-600 font-medium">Emergency Dispatch Available</div></div>
+                </div>
+                <div class="flex flex-col sm:flex-row items-center gap-3.5">
+                  <div class="w-12 h-12 rounded-xl bg-navy text-brandOrange flex items-center justify-center text-xl shrink-0"><i class="fa-solid fa-shield-halved"></i></div>
+                  <div><div class="font-display font-extrabold text-navy text-lg">Licensed & Insured</div><div class="text-xs text-slate-600 font-medium">Trained, Background-Checked Techs</div></div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- MAIN SERVICES OVERVIEW (5 CATEGORIES) -->
+          <section class="py-16 sm:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-xs font-bold uppercase tracking-[0.18em] text-brandOrange">Complete Home Services</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-navy mt-2 mb-4">One Trusted Team for Every System in Your Home</h2>
+                <p class="text-slate-600">Select a service category below to explore dedicated pages for every Air Conditioning, Heating, Plumbing, Electrical, and Generator solution.</p>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
+                ${SERVICE_CATEGORIES.map(cat => `
+                  <a href="#/${cat.id}/${cat.items[0].slug}" class="service-card group bg-white border border-slate-200 rounded-2xl overflow-hidden flex flex-col">
+                    <div class="h-36 overflow-hidden bg-navy">
+                      <img src="${cat.image}" alt="${cat.title} services" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col">
+                      <div class="w-10 h-10 -mt-10 mb-3 rounded-lg bg-brandOrange text-white flex items-center justify-center shadow-md border-2 border-white">
+                        <i class="fa-solid ${cat.icon}"></i>
+                      </div>
+                      <h3 class="font-bold text-lg text-navy group-hover:text-brandOrange transition mb-1.5">${cat.title}</h3>
+                      <p class="text-xs text-slate-600 leading-relaxed flex-1">${cat.tagline}</p>
+                      <span class="mt-4 inline-flex items-center gap-1.5 text-xs font-bold text-navy group-hover:text-brandOrange">
+                        Explore ${cat.items.length} Service${cat.items.length > 1 ? 's' : ''} <i class="fa-solid fa-arrow-right"></i>
+                      </span>
+                    </div>
+                  </a>
+                `).join('')}
+              </div>
+            </div>
+          </section>
+
+          <!-- DEDICATED CATEGORY SERVICE CARD GRIDS -->
+          ${SERVICE_CATEGORIES.filter(c => c.id !== 'generators').map((cat, idx) => `
+            <section class="py-14 sm:py-20 ${idx % 2 === 0 ? 'bg-lightGrey' : 'bg-white'} border-t border-slate-200/70">
+              <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+                  <div>
+                    <span class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-brandOrange">
+                      <i class="fa-solid ${cat.icon}"></i> ${cat.title}
+                    </span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-navy mt-1.5">${cat.title} Services</h2>
+                  </div>
+                  <a href="#/${cat.id}/${cat.items[0].slug}" class="inline-flex items-center gap-2 text-sm font-bold text-navy hover:text-brandOrange transition">
+                    View All ${cat.title} <i class="fa-solid fa-arrow-right"></i>
+                  </a>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
+                  ${cat.items.map(item => `
+                    <a href="#/${cat.id}/${item.slug}" class="service-card bg-white rounded-xl border border-slate-200 p-5 flex flex-col justify-between">
+                      <div>
+                        <h3 class="font-bold text-base text-navy mb-2">${item.name}</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">${item.short}</p>
+                      </div>
+                      <span class="mt-4 text-xs font-bold text-brandOrange inline-flex items-center gap-1.5">
+                        Learn More <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                      </span>
+                    </a>
+                  `).join('')}
+                </div>
+              </div>
+            </section>
+          `).join('')}
+
+          <!-- GENERATORS SPOTLIGHT -->
+          <section class="py-16 sm:py-24 bg-navy text-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+              <div class="rounded-2xl overflow-hidden shadow-2xl border border-white/10">
+                <img src="${PHOTOS.generator}" alt="Whole-home standby generator installation" loading="lazy" class="w-full h-80 sm:h-96 object-cover" />
+              </div>
+              <div>
+                <span class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-brandOrange mb-3">
+                  <i class="fa-solid fa-car-battery"></i> Standby Power Protection
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold mb-5">Whole-Home Generator Solutions</h2>
+                <p class="text-slate-300 leading-relaxed mb-6">
+                  When Gulf Coast storms disrupt the grid, a permanently installed standby generator automatically powers your air conditioning, refrigeration, lighting, and essential home circuits.
+                </p>
+                <ul class="space-y-3 text-sm text-slate-200 mb-8">
+                  <li class="flex items-center gap-3"><i class="fa-solid fa-check text-brandOrange"></i> Proper load calculation & transfer switch installation</li>
+                  <li class="flex items-center gap-3"><i class="fa-solid fa-check text-brandOrange"></i> Licensed electrical and gas line hookups under one roof</li>
+                  <li class="flex items-center gap-3"><i class="fa-solid fa-check text-brandOrange"></i> Annual preventive maintenance & testing</li>
+                </ul>
+                <div class="flex flex-wrap gap-4">
+                  <a href="#/generators/generators" class="bg-brandOrange hover:bg-brandOrange-hover text-white font-bold px-7 py-3.5 rounded-xl transition">Explore Generator Services</a>
+                  <a href="tel:8326994685" class="bg-white/10 hover:bg-white/20 text-white font-bold px-7 py-3.5 rounded-xl border border-white/20 transition">Call (832) 699-4685</a>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- SPECIAL OFFERS SECTION (Illustrative Demo Placeholders) -->
+          <section class="py-16 sm:py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-[0.18em] text-brandOrange">Seasonal Promotions</span>
+                <h2 class="text-3xl font-extrabold text-navy mt-2 mb-3">Special Offers</h2>
+                <p class="text-sm text-slate-600">Illustrative offer layout cards for this redesign demonstration. Current verified promotions from airtechofhouston.com are connected at launch.</p>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="border-2 border-dashed border-slate-300 rounded-2xl p-6 bg-lightGrey/60 flex flex-col justify-between">
+                  <div>
+                    <span class="inline-block bg-navy text-white text-[11px] font-bold uppercase px-3 py-1 rounded-full mb-4">Illustrative Redesign Slot</span>
+                    <h3 class="text-xl font-extrabold text-navy mb-2">Seasonal AC Tune-Up Offer</h3>
+                    <p class="text-sm text-slate-600 mb-6">Reserved card layout for Air Tech of Houston’s verified seasonal air conditioning maintenance special.</p>
+                  </div>
+                  <a href="#/contact" class="inline-flex items-center justify-center bg-brandOrange hover:bg-brandOrange-hover text-white font-bold text-sm py-3 rounded-lg transition">Ask About Current Specials</a>
+                </div>
+                <div class="border-2 border-dashed border-slate-300 rounded-2xl p-6 bg-lightGrey/60 flex flex-col justify-between">
+                  <div>
+                    <span class="inline-block bg-navy text-white text-[11px] font-bold uppercase px-3 py-1 rounded-full mb-4">Illustrative Redesign Slot</span>
+                    <h3 class="text-xl font-extrabold text-navy mb-2">Repair & Service Call Offer</h3>
+                    <p class="text-sm text-slate-600 mb-6">Reserved card layout for current verified repair, drain cleaning, or electrical inspection offers.</p>
+                  </div>
+                  <a href="#/contact" class="inline-flex items-center justify-center bg-brandOrange hover:bg-brandOrange-hover text-white font-bold text-sm py-3 rounded-lg transition">Request Current Offer</a>
+                </div>
+                <div class="border-2 border-dashed border-slate-300 rounded-2xl p-6 bg-lightGrey/60 flex flex-col justify-between">
+                  <div>
+                    <span class="inline-block bg-navy text-white text-[11px] font-bold uppercase px-3 py-1 rounded-full mb-4">Illustrative Redesign Slot</span>
+                    <h3 class="text-xl font-extrabold text-navy mb-2">System Replacement Financing</h3>
+                    <p class="text-sm text-slate-600 mb-6">Reserved card layout for verified financing terms on new HVAC, water heater, or generator installations.</p>
+                  </div>
+                  <a href="#/contact" class="inline-flex items-center justify-center bg-brandOrange hover:bg-brandOrange-hover text-white font-bold text-sm py-3 rounded-lg transition">Inquire About Financing</a>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- WHY CHOOSE AIR TECH & GUARANTEES -->
+          <section class="py-16 sm:py-20 bg-lightGrey border-t border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-[0.18em] text-brandOrange">Why Choose Air Tech of Houston</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-navy mt-2 mb-5">Reliable Craftsmanship Backed by Decades of Trust</h2>
+                <p class="text-slate-600 leading-relaxed mb-8">
+                  Since 1985, homeowners across Houston, Conroe, The Woodlands, Humble, Katy, and Pasadena have relied on our team for honest diagnostics, clean workmanship, and responsive 24/7 support.
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div class="bg-white rounded-xl p-5 border border-slate-200">
+                    <i class="fa-solid fa-file-invoice-dollar text-brandOrange text-xl mb-2"></i>
+                    <h3 class="font-bold text-navy mb-1">Upfront Communication</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">Clear explanations and options reviewed with you before work begins.</p>
+                  </div>
+                  <div class="bg-white rounded-xl p-5 border border-slate-200">
+                    <i class="fa-solid fa-user-shield text-brandOrange text-xl mb-2"></i>
+                    <h3 class="font-bold text-navy mb-1">Licensed Technicians</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">Skilled HVAC, plumbing, and electrical specialists trained on modern systems.</p>
+                  </div>
+                  <div class="bg-white rounded-xl p-5 border border-slate-200">
+                    <i class="fa-solid fa-truck-fast text-brandOrange text-xl mb-2"></i>
+                    <h3 class="font-bold text-navy mb-1">24/7 Emergency Response</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">Dispatched from 6 local branches across Greater Houston.</p>
+                  </div>
+                  <div class="bg-white rounded-xl p-5 border border-slate-200">
+                    <i class="fa-solid fa-house-circle-check text-brandOrange text-xl mb-2"></i>
+                    <h3 class="font-bold text-navy mb-1">Respect for Your Home</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">Protective floor coverings and thorough cleanup after every job.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="rounded-2xl overflow-hidden shadow-xl border border-slate-200">
+                <img src="${PHOTOS.home}" alt="Beautiful Greater Houston residential home" loading="lazy" class="w-full h-80 sm:h-[440px] object-cover" />
+              </div>
+            </div>
+          </section>
+
+          <!-- CUSTOMER REVIEWS PLACEHOLDER (No fake reviews) -->
+          <section class="py-16 sm:py-20 bg-white border-t border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+              <span class="text-xs font-bold uppercase tracking-[0.18em] text-brandOrange">Homeowner Feedback</span>
+              <h2 class="text-3xl font-extrabold text-navy mt-2 mb-4">Customer Reviews</h2>
+              <div class="max-w-3xl mx-auto bg-lightGrey border border-slate-200 rounded-2xl p-8 sm:p-10">
+                <div class="flex justify-center gap-1 text-brandOrange text-xl mb-4">
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="font-bold text-navy text-lg mb-2">Verified Original Google/Customer Reviews Imported in Production</p>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  To preserve strict authenticity for this redesign demonstration, no invented testimonials are displayed here. Air Tech of Houston’s verified live reviews feed connects directly into this carousel layout upon deployment.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- SIX SERVICE LOCATIONS GRID -->
+          <section class="py-16 sm:py-20 bg-lightGrey border-t border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-[0.18em] text-brandOrange">6 Greater Houston Branches</span>
+                <h2 class="text-3xl font-extrabold text-navy mt-2 mb-3">Serving Communities Across Greater Houston</h2>
+                <p class="text-sm text-slate-600">Select your nearest location for local service information and direct click-to-call dispatch.</p>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                ${LOCATIONS.map(loc => `
+                  <div class="service-card bg-white border border-slate-200 rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                      <div class="flex items-center justify-between gap-2 mb-3">
+                        <span class="text-[11px] font-bold uppercase tracking-wider bg-brandOrange-soft text-brandOrange px-2.5 py-1 rounded-full">${loc.badge}</span>
+                        <i class="fa-solid fa-location-dot text-navy/30 text-lg"></i>
+                      </div>
+                      <h3 class="text-xl font-extrabold text-navy mb-2">${loc.full}</h3>
+                      <p class="text-sm text-slate-600 leading-relaxed mb-5">${loc.desc}</p>
+                    </div>
+                    <div class="flex flex-col sm:flex-row gap-2.5 pt-4 border-t border-slate-100">
+                      <a href="tel:${loc.tel}" class="flex-1 inline-flex items-center justify-center gap-2 bg-navy hover:bg-navy-light text-white font-bold text-sm py-2.5 px-4 rounded-lg transition">
+                        <i class="fa-solid fa-phone text-xs text-brandOrange"></i> ${loc.phone}
+                      </a>
+                      <a href="#/locations/${loc.slug}" class="inline-flex items-center justify-center gap-1.5 border border-slate-300 hover:border-brandOrange text-navy hover:text-brandOrange font-bold text-sm py-2.5 px-4 rounded-lg transition">
+                        Details
+                      </a>
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </section>
+
+          <!-- RECENT BLOG POSTS -->
+          <section class="py-16 sm:py-20 bg-white border-t border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+                <div>
+                  <span class="text-xs font-bold uppercase tracking-[0.18em] text-brandOrange">Homeowner Resource Center</span>
+                  <h2 class="text-3xl font-extrabold text-navy mt-1.5">Recent Blog Posts</h2>
+                </div>
+                <a href="#/blog" class="inline-flex items-center gap-2 text-sm font-bold text-navy hover:text-brandOrange transition">
+                  View All Articles <i class="fa-solid fa-arrow-right"></i>
+                </a>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                ${BLOG_POSTS.map(post => `
+                  <a href="#/blog/${post.slug}" class="service-card group bg-white border border-slate-200 rounded-2xl overflow-hidden flex flex-col">
+                    <div class="h-44 overflow-hidden bg-slate-100">
+                      <img src="${post.image}" alt="${post.title}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col">
+                      <div class="flex items-center justify-between text-[11px] font-bold text-slate-400 mb-2">
+                        <span class="text-brandOrange uppercase">${post.category}</span>
+                        <span>${post.readTime}</span>
+                      </div>
+                      <h3 class="font-bold text-base text-navy group-hover:text-brandOrange transition leading-snug mb-2">${post.title}</h3>
+                      <p class="text-xs text-slate-600 leading-relaxed flex-1">${post.excerpt}</p>
+                    </div>
+                  </a>
+                `).join('')}
+              </div>
+            </div>
+          </section>
+
+          <!-- STRONG CONTACT & REQUEST SERVICE SECTION -->
+          <section class="py-16 sm:py-24 bg-navy text-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-5 gap-10 items-start">
+              <div class="lg:col-span-2 space-y-6">
+                <span class="text-xs font-bold uppercase tracking-[0.18em] text-brandOrange">Schedule Today</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold leading-tight">Need Fast, Reliable Service?</h2>
+                <p class="text-slate-300 leading-relaxed">
+                  Request an appointment online using our interactive form or call your nearest Air Tech of Houston branch directly for immediate assistance.
+                </p>
+                <div class="space-y-3 pt-2">
+                  <a href="tel:8326994685" class="flex items-center gap-3 p-4 rounded-xl bg-white/10 hover:bg-white/15 border border-white/10 transition">
+                    <i class="fa-solid fa-phone-volume text-brandOrange text-xl"></i>
+                    <div>
+                      <div class="text-xs text-slate-300 font-medium">Main Houston Dispatch (24/7)</div>
+                      <div class="text-lg font-extrabold text-white">(832) 699-4685</div>
+                    </div>
+                  </a>
+                </div>
+              </div>
+              <div class="lg:col-span-3 bg-white text-navy rounded-2xl p-6 sm:p-8 shadow-2xl">
+                <h3 class="text-xl font-extrabold text-navy mb-1">Request Service</h3>
+                <p class="text-sm text-slate-500 mb-6">Complete the form below to test the booking workflow.</p>
+                ${renderServiceForm()}
+              </div>
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    function renderServicePage(catId, slug) {
+      const found = findService(catId, slug);
+      if (!found) return renderHomePage();
+      const { category, item } = found;
+      document.title = `${item.name} | ${category.title} | Air Tech of Houston`;
+
+      return `
+        <div class="view-enter">
+          <!-- Breadcrumb & Hero Header -->
+          <section class="relative bg-navy text-white overflow-hidden">
+            <img src="${category.image}" alt="${item.name}" class="absolute inset-0 w-full h-full object-cover opacity-25" />
+            <div class="absolute inset-0 bg-gradient-to-r from-navy via-navy/92 to-navy/70"></div>
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+              <nav class="flex flex-wrap items-center gap-2 text-xs text-slate-300 mb-4" aria-label="Breadcrumb">
+                <a href="#/" class="hover:text-white">Home</a>
+                <i class="fa-solid fa-chevron-right text-[9px] text-brandOrange"></i>
+                <a href="#/${category.id}/${category.items[0].slug}" class="hover:text-white">${category.title}</a>
+                <i class="fa-solid fa-chevron-right text-[9px] text-brandOrange"></i>
+                <span class="text-white font-semibold">${item.name}</span>
+              </nav>
+              <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight mb-4">${item.name}</h1>
+              <p class="text-lg text-slate-200 max-w-2xl leading-relaxed mb-8">${item.short}</p>
+              <div class="flex flex-wrap gap-3">
+                <a href="tel:8326994685" class="inline-flex items-center gap-2 bg-brandOrange hover:bg-brandOrange-hover text-white font-bold px-6 py-3.5 rounded-xl transition">
+                  <i class="fa-solid fa-phone-volume"></i> Call (832) 699-4685
+                </a>
+                <a href="#service-booking" class="inline-flex items-center gap-2 bg-white hover:bg-lightGrey text-navy font-bold px-6 py-3.5 rounded-xl transition">
+                  Request ${item.name}
+                </a>
+              </div>
+            </div>
+          </section>
+
+          <!-- Main Content + Related Sidebar -->
+          <section class="py-14 sm:py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-3 gap-12">
+              <div class="lg:col-span-2 space-y-12">
+                <!-- Overview -->
+                <div>
+                  <h2 class="text-2xl sm:text-3xl font-extrabold text-navy mb-4">Professional ${item.name} in Greater Houston</h2>
+                  <p class="text-slate-600 leading-relaxed mb-4">
+                    Air Tech of Houston has been serving Greater Houston homeowners and businesses since 1985. Our licensed technicians deliver dependable <strong>${item.name.toLowerCase()}</strong> solutions engineered for safety, long-term reliability, and everyday comfort across Houston, Conroe, The Woodlands, Humble, Katy, and Pasadena.
+                  </p>
+                  <p class="text-slate-600 leading-relaxed">
+                    Whether you need urgent troubleshooting, a seasonal inspection, or a complete system upgrade, our team explains your options clearly and completes every job cleanly and professionally.
+                  </p>
+                </div>
+
+                <!-- Key Benefits -->
+                <div>
+                  <h3 class="text-xl font-extrabold text-navy mb-5">Key Benefits of Choosing Air Tech</h3>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    ${[
+                      { icon: 'fa-bolt', title: 'Fast Local Dispatch', text: 'Six Greater Houston branches allow rapid scheduling and 24/7 emergency response.' },
+                      { icon: 'fa-shield-halved', title: 'Licensed & Insured', text: 'Experienced technicians following Texas safety codes and best practices.' },
+                      { icon: 'fa-magnifying-glass', title: 'Thorough Diagnostics', text: 'We identify the root cause so repairs last instead of temporary fixes.' },
+                      { icon: 'fa-handshake', title: 'Trusted Since 1985', text: 'Decades of homeowner trust across Greater Houston communities.' }
+                    ].map(b => `
+                      <div class="bg-lightGrey rounded-xl p-5 border border-slate-200">
+                        <i class="fa-solid ${b.icon} text-brandOrange text-lg mb-2"></i>
+                        <h4 class="font-bold text-navy text-sm mb-1">${b.title}</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">${b.text}</p>
+                      </div>
+                    `).join('')}
+                  </div>
+                </div>
+
+                <!-- Process Steps -->
+                <div>
+                  <h3 class="text-xl font-extrabold text-navy mb-5">Our 3-Step Service Process</h3>
+                  <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+                    <div class="border border-slate-200 rounded-xl p-5">
+                      <div class="w-9 h-9 rounded-full bg-navy text-white font-extrabold flex items-center justify-center mb-3">1</div>
+                      <h4 class="font-bold text-navy mb-1">Schedule</h4>
+                      <p class="text-xs text-slate-600">Call your nearest branch or request service online in minutes.</p>
+                    </div>
+                    <div class="border border-slate-200 rounded-xl p-5">
+                      <div class="w-9 h-9 rounded-full bg-brandOrange text-white font-extrabold flex items-center justify-center mb-3">2</div>
+                      <h4 class="font-bold text-navy mb-1">Inspect & Advise</h4>
+                      <p class="text-xs text-slate-600">A licensed tech inspects the system and reviews clear options upfront.</p>
+                    </div>
+                    <div class="border border-slate-200 rounded-xl p-5">
+                      <div class="w-9 h-9 rounded-full bg-navy text-white font-extrabold flex items-center justify-center mb-3">3</div>
+                      <h4 class="font-bold text-navy mb-1">Complete & Test</h4>
+                      <p class="text-xs text-slate-600">We perform the work, test performance, and leave your space clean.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- FAQs -->
+                <div>
+                  <h3 class="text-xl font-extrabold text-navy mb-4">Frequently Asked Questions</h3>
+                  <div class="space-y-3">
+                    <details class="group bg-lightGrey border border-slate-200 rounded-xl p-4" open>
+                      <summary class="font-bold text-sm text-navy cursor-pointer flex items-center justify-between">
+                        Do you offer emergency ${item.name.toLowerCase()} across Greater Houston?
+                        <i class="fa-solid fa-chevron-down text-xs text-brandOrange group-open:rotate-180 transition"></i>
+                      </summary>
+                      <p class="text-sm text-slate-600 mt-3 leading-relaxed">Yes. Air Tech of Houston provides 24/7 emergency dispatch through our Houston, Conroe, The Woodlands, Humble, Katy, and Pasadena locations.</p>
+                    </details>
+                    <details class="group bg-lightGrey border border-slate-200 rounded-xl p-4">
+                      <summary class="font-bold text-sm text-navy cursor-pointer flex items-center justify-between">
+                        Which areas do your technicians cover?
+                        <i class="fa-solid fa-chevron-down text-xs text-brandOrange group-open:rotate-180 transition"></i>
+                      </summary>
+                      <p class="text-sm text-slate-600 mt-3 leading-relaxed">We serve Houston, Conroe, The Woodlands, Humble, Katy, Pasadena, and surrounding Greater Houston communities.</p>
+                    </details>
+                    <details class="group bg-lightGrey border border-slate-200 rounded-xl p-4">
+                      <summary class="font-bold text-sm text-navy cursor-pointer flex items-center justify-between">
+                        How do I schedule an appointment?
+                        <i class="fa-solid fa-chevron-down text-xs text-brandOrange group-open:rotate-180 transition"></i>
+                      </summary>
+                      <p class="text-sm text-slate-600 mt-3 leading-relaxed">Use the Request Service form below or call your local branch directly for immediate scheduling.</p>
+                    </details>
+                  </div>
+                </div>
+
+                <!-- Inline Booking Form -->
+                <div id="service-booking" class="bg-lightGrey border border-slate-200 rounded-2xl p-6 sm:p-8">
+                  <h3 class="text-xl font-extrabold text-navy mb-1">Request ${item.name}</h3>
+                  <p class="text-sm text-slate-600 mb-6">Select your preferred branch and submit your demo request below.</p>
+                  ${renderServiceForm(category.title)}
+                </div>
+              </div>
+
+              <!-- Related Services Sidebar -->
+              <aside class="space-y-6">
+                <div class="bg-lightGrey border border-slate-200 rounded-2xl p-6 sticky top-24">
+                  <h3 class="font-extrabold text-navy text-base mb-4 pb-3 border-b border-slate-200">
+                    <i class="fa-solid ${category.icon} text-brandOrange mr-2"></i>All ${category.title} Services
+                  </h3>
+                  <ul class="space-y-1.5">
+                    ${category.items.map(s => `
+                      <li>
+                        <a href="#/${category.id}/${s.slug}" class="flex items-center justify-between px-3 py-2 rounded-lg text-sm font-semibold transition ${s.slug === item.slug ? 'bg-navy text-white' : 'text-slate-700 hover:bg-white hover:text-brandOrange'}">
+                          <span>${s.name}</span>
+                          <i class="fa-solid fa-chevron-right text-[10px] opacity-60"></i>
+                        </a>
+                      </li>
+                    `).join('')}
+                  </ul>
+                  <div class="mt-6 pt-6 border-t border-slate-200">
+                    <p class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Need Immediate Help?</p>
+                    <a href="tel:8326994685" class="flex items-center justify-center gap-2 w-full bg-brandOrange hover:bg-brandOrange-hover text-white font-bold py-3 rounded-xl transition">
+                      <i class="fa-solid fa-phone-volume"></i> (832) 699-4685
+                    </a>
+                  </div>
+                </div>
+              </aside>
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    function renderLocationPage(slug) {
+      const loc = findLocation(slug) || LOCATIONS[0];
+      document.title = `${loc.full} | Air Tech of Houston — ${loc.phone}`;
+
+      return `
+        <div class="view-enter">
+          <section class="relative bg-navy text-white overflow-hidden">
+            <img src="${PHOTOS.home}" alt="Air Tech of Houston serving ${loc.full}" class="absolute inset-0 w-full h-full object-cover opacity-25" />
+            <div class="absolute inset-0 bg-gradient-to-r from-navy via-navy/92 to-navy/70"></div>
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+              <nav class="flex items-center gap-2 text-xs text-slate-300 mb-4">
+                <a href="#/" class="hover:text-white">Home</a>
+                <i class="fa-solid fa-chevron-right text-[9px] text-brandOrange"></i>
+                <span>Locations</span>
+                <i class="fa-solid fa-chevron-right text-[9px] text-brandOrange"></i>
+                <span class="text-white font-semibold">${loc.full}</span>
+              </nav>
+              <span class="inline-block bg-brandOrange text-white text-xs font-bold uppercase px-3 py-1 rounded-full mb-4">${loc.badge}</span>
+              <h1 class="text-3xl sm:text-5xl font-extrabold mb-4">Air Tech of Houston — ${loc.full}</h1>
+              <p class="text-lg text-slate-200 max-w-2xl leading-relaxed mb-8">${loc.desc}</p>
+              <a href="tel:${loc.tel}" class="inline-flex items-center gap-2.5 bg-brandOrange hover:bg-brandOrange-hover text-white font-bold text-lg px-8 py-4 rounded-xl shadow-xl transition">
+                <i class="fa-solid fa-phone-volume"></i> Call ${loc.phone}
+              </a>
+            </div>
+          </section>
+
+          <section class="py-14 sm:py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-3 gap-12">
+              <div class="lg:col-span-2 space-y-10">
+                <div>
+                  <h2 class="text-2xl sm:text-3xl font-extrabold text-navy mb-4">Available Services in ${loc.full}</h2>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    ${SERVICE_CATEGORIES.map(cat => `
+                      <div class="bg-lightGrey border border-slate-200 rounded-xl p-5">
+                        <h3 class="font-bold text-navy mb-2 flex items-center gap-2"><i class="fa-solid ${cat.icon} text-brandOrange"></i> ${cat.title}</h3>
+                        <ul class="space-y-1 text-sm text-slate-600">
+                          ${cat.items.slice(0, 5).map(i => `<li><a href="#/${cat.id}/${i.slug}" class="hover:text-brandOrange transition">• ${i.name}</a></li>`).join('')}
+                        </ul>
+                      </div>
+                    `).join('')}
+                  </div>
+                </div>
+                <div class="bg-lightGrey border border-slate-200 rounded-2xl p-6 sm:p-8">
+                  <h3 class="text-xl font-extrabold text-navy mb-1">Book Service in ${loc.full}</h3>
+                  <p class="text-sm text-slate-600 mb-6">Schedule locally with our ${loc.name} team.</p>
+                  ${renderServiceForm('', loc.full)}
+                </div>
+              </div>
+              <aside>
+                <div class="bg-lightGrey border border-slate-200 rounded-2xl p-6 sticky top-24">
+                  <h3 class="font-extrabold text-navy mb-4 pb-3 border-b border-slate-200">All 6 Locations</h3>
+                  <ul class="space-y-2">
+                    ${LOCATIONS.map(l => `
+                      <li>
+                        <a href="#/locations/${l.slug}" class="flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-semibold transition ${l.slug === loc.slug ? 'bg-navy text-white' : 'text-slate-700 hover:bg-white hover:text-brandOrange'}">
+                          <span>${l.full}</span>
+                          <span class="text-xs ${l.slug === loc.slug ? 'text-brandOrange' : 'text-slate-500'}">${l.phone}</span>
+                        </a>
+                      </li>
+                    `).join('')}
+                  </ul>
+                </div>
+              </aside>
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    function renderBlogIndex() {
+      document.title = 'Blog & Home Comfort Tips | Air Tech of Houston';
+      return `
+        <div class="view-enter">
+          <section class="bg-navy text-white py-14 sm:py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <span class="text-xs font-bold uppercase tracking-[0.18em] text-brandOrange">Resource Center</span>
+              <h1 class="text-3xl sm:text-5xl font-extrabold mt-2 mb-4">Blog & Maintenance Tips</h1>
+              <p class="text-slate-300 max-w-2xl">Practical advice on air conditioning, heating, plumbing, electrical safety, and whole-home generators for Greater Houston homeowners.</p>
+            </div>
+          </section>
+          <section class="py-14 bg-lightGrey">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-8">
+              ${BLOG_POSTS.map(post => `
+                <a href="#/blog/${post.slug}" class="service-card group bg-white border border-slate-200 rounded-2xl overflow-hidden flex flex-col">
+                  <div class="h-56 overflow-hidden">
+                    <img src="${post.image}" alt="${post.title}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+                  </div>
+                  <div class="p-6 flex-1 flex flex-col">
+                    <div class="flex items-center gap-3 text-xs font-bold text-slate-400 mb-3">
+                      <span class="text-brandOrange uppercase">${post.category}</span>
+                      <span>•</span><span>${post.date}</span>
+                      <span>•</span><span>${post.readTime}</span>
+                    </div>
+                    <h2 class="text-xl font-extrabold text-navy group-hover:text-brandOrange transition mb-3">${post.title}</h2>
+                    <p class="text-sm text-slate-600 leading-relaxed flex-1">${post.excerpt}</p>
+                    <span class="mt-5 text-sm font-bold text-brandOrange inline-flex items-center gap-1.5">Read Article <i class="fa-solid fa-arrow-right text-xs"></i></span>
+                  </div>
+                </a>
+              `).join('')}
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    function renderBlogArticle(slug) {
+      const post = findBlog(slug) || BLOG_POSTS[0];
+      document.title = `${post.title} | Air Tech of Houston`;
+      return `
+        <div class="view-enter">
+          <section class="bg-navy text-white py-12 sm:py-16">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+              <a href="#/blog" class="inline-flex items-center gap-2 text-xs font-bold text-brandOrange hover:text-white mb-6 transition">
+                <i class="fa-solid fa-arrow-left"></i> Back to All Articles
+              </a>
+              <div class="flex items-center gap-3 text-xs font-bold text-slate-300 mb-3">
+                <span class="bg-brandOrange text-white px-2.5 py-0.5 rounded-full">${post.category}</span>
+                <span>${post.date}</span> • <span>${post.readTime}</span>
+              </div>
+              <h1 class="text-3xl sm:text-4xl font-extrabold leading-tight">${post.title}</h1>
+            </div>
+          </section>
+          <article class="py-12 sm:py-16 bg-white">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+              <img src="${post.image}" alt="${post.title}" class="w-full h-72 sm:h-96 object-cover rounded-2xl shadow-lg mb-10" />
+              <div class="space-y-5 text-slate-700 leading-relaxed text-base sm:text-lg">
+                ${post.content.map(p => `<p>${p}</p>`).join('')}
+              </div>
+              <div class="mt-12 p-8 bg-lightGrey border border-slate-200 rounded-2xl flex flex-col sm:flex-row items-center justify-between gap-6">
+                <div>
+                  <h3 class="text-xl font-extrabold text-navy mb-1">Need Help From a Licensed Technician?</h3>
+                  <p class="text-sm text-slate-600">Air Tech of Houston serves Greater Houston 24/7.</p>
+                </div>
+                <a href="tel:8326994685" class="shrink-0 bg-brandOrange hover:bg-brandOrange-hover text-white font-bold px-6 py-3.5 rounded-xl transition">Call (832) 699-4685</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      `;
+    }
+
+    function renderSpecialOffers() {
+      document.title = 'Special Offers | Air Tech of Houston';
+      return `
+        <div class="view-enter">
+          <section class="bg-navy text-white py-14 sm:py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <span class="text-xs font-bold uppercase tracking-[0.18em] text-brandOrange">Promotions</span>
+              <h1 class="text-3xl sm:text-5xl font-extrabold mt-2 mb-4">Special Offers</h1>
+              <p class="text-slate-300 max-w-2xl">Illustrative offer layout placeholders for this redesign demonstration. Verified promotions from airtechofhouston.com are connected directly in production.</p>
+            </div>
+          </section>
+          <section class="py-16 bg-lightGrey">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+              ${['Air Conditioning Tune-Up Slot', 'Plumbing & Drain Service Slot', 'Heating & Furnace Check Slot', 'Electrical Panel Inspection Slot', 'Tankless Water Heater Slot', 'Standby Generator Consultation Slot'].map(title => `
+                <div class="bg-white border-2 border-dashed border-slate-300 rounded-2xl p-6 flex flex-col justify-between">
+                  <div>
+                    <span class="inline-block bg-navy text-white text-[11px] font-bold uppercase px-3 py-1 rounded-full mb-4">Illustrative Demo Slot</span>
+                    <h2 class="text-xl font-extrabold text-navy mb-2">${title}</h2>
+                    <p class="text-sm text-slate-600 mb-6">Placeholder card ready for Air Tech of Houston’s verified seasonal offer details and disclaimer terms.</p>
+                  </div>
+                  <a href="#/contact" class="w-full text-center bg-brandOrange hover:bg-brandOrange-hover text-white font-bold text-sm py-3 rounded-lg transition">Inquire About Offers</a>
+                </div>
+              `).join('')}
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    function renderAboutPage() {
+      document.title = 'About Us | Air Tech of Houston — Established 1985';
+      return `
+        <div class="view-enter">
+          <section class="bg-navy text-white py-14 sm:py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <span class="text-xs font-bold uppercase tracking-[0.18em] text-brandOrange">Established 1985</span>
+              <h1 class="text-3xl sm:text-5xl font-extrabold mt-2 mb-4">About Air Tech of Houston</h1>
+              <p class="text-slate-300 max-w-2xl">Serving Greater Houston families and businesses with dependable heating, air conditioning, plumbing, electrical, and generator solutions for decades.</p>
+            </div>
+          </section>
+          <section class="py-16 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+              <img src="${PHOTOS.acTech}" alt="Air Tech of Houston Technician" class="rounded-2xl shadow-xl w-full h-96 object-cover" />
+              <div class="space-y-5">
+                <h2 class="text-3xl font-extrabold text-navy">Committed to Quality Across 6 Locations</h2>
+                <p class="text-slate-600 leading-relaxed">
+                  Founded in 1985, Air Tech of Houston has grown from a local cooling contractor into a full-service home infrastructure provider supporting Houston, Conroe, The Woodlands, Humble, Katy, and Pasadena.
+                </p>
+                <p class="text-slate-600 leading-relaxed">
+                  Our mission remains simple: deliver honest advice, responsive 24/7 service, and lasting workmanship across every air conditioner, furnace, pipe, panel, and generator we touch.
+                </p>
+                <a href="#/contact" class="inline-flex items-center gap-2 bg-brandOrange hover:bg-brandOrange-hover text-white font-bold px-7 py-3.5 rounded-xl transition">Request Service</a>
+              </div>
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    function renderContactPage() {
+      document.title = 'Contact & Request Service | Air Tech of Houston';
+      return `
+        <div class="view-enter">
+          <section class="bg-navy text-white py-14 sm:py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <span class="text-xs font-bold uppercase tracking-[0.18em] text-brandOrange">24/7 Dispatch</span>
+              <h1 class="text-3xl sm:text-5xl font-extrabold mt-2 mb-4">Contact & Request Service</h1>
+              <p class="text-slate-300 max-w-2xl">Schedule an appointment using our online booking form or call any of our 6 Greater Houston locations directly.</p>
+            </div>
+          </section>
+          <section class="py-14 bg-lightGrey">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-5 gap-10">
+              <div class="lg:col-span-3 bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm">
+                <h2 class="text-2xl font-extrabold text-navy mb-2">Request Service Online</h2>
+                <p class="text-sm text-slate-600 mb-6">All fields marked * are required for demo validation.</p>
+                ${renderServiceForm()}
+              </div>
+              <div class="lg:col-span-2 space-y-4">
+                <h2 class="text-xl font-extrabold text-navy mb-2">Direct Branch Phone Numbers</h2>
+                ${LOCATIONS.map(l => `
+                  <a href="tel:${l.tel}" class="flex items-center justify-between bg-white border border-slate-200 hover:border-brandOrange rounded-xl p-4 transition">
+                    <div>
+                      <div class="font-bold text-navy">${l.full}</div>
+                      <div class="text-xs text-slate-500">${l.badge}</div>
+                    </div>
+                    <span class="font-extrabold text-brandOrange">${l.phone}</span>
+                  </a>
+                `).join('')}
+              </div>
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    // ==================== NAVIGATION POPULATION ====================
+    function populateMenus() {
+      const renderLinks = (catId) => {
+        const cat = findCategory(catId);
+        return cat.items.map(i => `
+          <a href="#/${cat.id}/${i.slug}" class="px-3 py-2 rounded-lg text-sm font-medium text-navy hover:bg-lightGrey hover:text-brandOrange transition flex items-center justify-between">
+            <span>${i.name}</span>
+          </a>
+        `).join('');
+      };
+      document.getElementById('nav-ac-list').innerHTML = renderLinks('air-conditioning');
+      document.getElementById('nav-heating-list').innerHTML = renderLinks('heating');
+      document.getElementById('nav-plumbing-list').innerHTML = renderLinks('plumbing');
+      document.getElementById('nav-electrical-list').innerHTML = renderLinks('electrical');
+
+      document.getElementById('nav-locations-list').innerHTML = LOCATIONS.map(l => `
+        <a href="#/locations/${l.slug}" class="px-3 py-2 rounded-lg text-sm font-medium text-navy hover:bg-lightGrey hover:text-brandOrange transition flex items-center justify-between">
+          <span>${l.full}</span>
+          <span class="text-[11px] font-bold text-slate-400">${l.phone}</span>
+        </a>
+      `).join('');
+
+      // Footer links
+      document.getElementById('footerLocations').innerHTML = LOCATIONS.map(l => `
+        <a href="tel:${l.tel}" class="hover:text-brandOrange transition"><span class="text-white font-semibold">${l.name}:</span> ${l.phone}</a>
+      `).join('');
+
+      const acCat = findCategory('air-conditioning');
+      const heatCat = findCategory('heating');
+      document.getElementById('footerHvacLinks').innerHTML = [
+        ...acCat.items.map(i => `<li><a href="#/air-conditioning/${i.slug}" class="hover:text-white transition">${i.name}</a></li>`),
+        ...heatCat.items.map(i => `<li><a href="#/heating/${i.slug}" class="hover:text-white transition">${i.name}</a></li>`),
+        `<li><a href="#/generators/generators" class="hover:text-white transition font-semibold text-brandOrange">Generators</a></li>`
+      ].join('');
+
+      const plumbCat = findCategory('plumbing');
+      document.getElementById('footerPlumbingLinks').innerHTML = plumbCat.items.map(i => `
+        <li><a href="#/plumbing/${i.slug}" class="hover:text-white transition">${i.name}</a></li>
+      `).join('');
+
+      const elecCat = findCategory('electrical');
+      document.getElementById('footerElectricalLinks').innerHTML = [
+        ...elecCat.items.map(i => `<li><a href="#/electrical/${i.slug}" class="hover:text-white transition">${i.name}</a></li>`),
+        `<li class="pt-3 border-t border-white/10"><a href="#/special-offers" class="hover:text-white transition font-semibold">Special Offers</a></li>`,
+        `<li><a href="#/blog" class="hover:text-white transition font-semibold">Blog & Tips</a></li>`,
+        `<li><a href="#/contact" class="hover:text-white transition font-semibold">Request Service</a></li>`
+      ].join('');
+
+      // Mobile accordion menu
+      const mobileHtml = [
+        ...SERVICE_CATEGORIES.map(cat => `
+          <details class="border border-slate-200 rounded-xl overflow-hidden">
+            <summary class="px-4 py-3 font-bold text-navy bg-lightGrey cursor-pointer flex items-center justify-between">
+              <span class="flex items-center gap-2.5"><i class="fa-solid ${cat.icon} text-brandOrange w-4"></i>${cat.title}</span>
+              <i class="fa-solid fa-chevron-down text-xs"></i>
+            </summary>
+            <div class="p-2 grid gap-1 bg-white">
+              ${cat.items.map(i => `<a href="#/${cat.id}/${i.slug}" class="mobile-nav-link px-3 py-2 text-sm text-slate-700 hover:bg-lightGrey hover:text-brandOrange rounded-lg">${i.name}</a>`).join('')}
+            </div>
+          </details>
+        `),
+        `<details class="border border-slate-200 rounded-xl overflow-hidden">
+          <summary class="px-4 py-3 font-bold text-navy bg-lightGrey cursor-pointer flex items-center justify-between">
+            <span class="flex items-center gap-2.5"><i class="fa-solid fa-location-dot text-brandOrange w-4"></i>Locations (6)</span>
+            <i class="fa-solid fa-chevron-down text-xs"></i>
+          </summary>
+          <div class="p-2 grid gap-1 bg-white">
+            ${LOCATIONS.map(l => `<a href="#/locations/${l.slug}" class="mobile-nav-link px-3 py-2 text-sm text-slate-700 hover:bg-lightGrey rounded-lg flex justify-between"><span>${l.full}</span><span class="text-brandOrange font-bold">${l.phone}</span></a>`).join('')}
+          </div>
+        </details>`,
+        `<div class="grid grid-cols-2 gap-2 pt-2">
+          <a href="#/special-offers" class="mobile-nav-link text-center py-2.5 rounded-lg border border-slate-200 text-sm font-bold text-navy">Special Offers</a>
+          <a href="#/blog" class="mobile-nav-link text-center py-2.5 rounded-lg border border-slate-200 text-sm font-bold text-navy">Blog</a>
+          <a href="#/about" class="mobile-nav-link text-center py-2.5 rounded-lg border border-slate-200 text-sm font-bold text-navy">About Us</a>
+          <a href="#/contact" class="mobile-nav-link text-center py-2.5 rounded-lg bg-brandOrange text-white text-sm font-bold">Request Service</a>
+        </div>`
+      ].join('');
+      document.getElementById('mobileMenuContent').innerHTML = mobileHtml;
+    }
+
+    // ==================== ROUTER ====================
+    function router() {
+      const hash = window.location.hash || '#/';
+      const parts = hash.replace(/^#\/?/, '').split('/').filter(Boolean);
+      const app = document.getElementById('app');
+
+      if (parts.length === 0) {
+        app.innerHTML = renderHomePage();
+      } else if (parts[0] === 'locations' && parts[1]) {
+        app.innerHTML = renderLocationPage(parts[1]);
+      } else if (parts[0] === 'blog' && parts[1]) {
+        app.innerHTML = renderBlogArticle(parts[1]);
+      } else if (parts[0] === 'blog') {
+        app.innerHTML = renderBlogIndex();
+      } else if (parts[0] === 'special-offers') {
+        app.innerHTML = renderSpecialOffers();
+      } else if (parts[0] === 'about') {
+        app.innerHTML = renderAboutPage();
+      } else if (parts[0] === 'contact') {
+        app.innerHTML = renderContactPage();
+      } else if (parts.length >= 2 && findCategory(parts[0])) {
+        app.innerHTML = renderServicePage(parts[0], parts[1]);
+      } else {
+        app.innerHTML = renderHomePage();
+      }
+
+      // Close mobile menu on navigate
+      document.getElementById('mobileMenu').classList.add('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      bindForms();
+    }
+
+    // ==================== FORM VALIDATION & DEMO MODAL ====================
+    function bindForms() {
+      document.querySelectorAll('.demo-service-form').forEach(form => {
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const data = new FormData(form);
+          const name = (data.get('name') || '').trim();
+          const phone = (data.get('phone') || '').trim();
+          const email = (data.get('email') || '').trim();
+          const service = (data.get('service') || '').trim();
+          const location = (data.get('location') || '').trim();
+
+          if (!name || !phone || !email || !service || !location) {
+            const modalMsg = document.getElementById('demoModalMessage');
+            modalMsg.textContent = 'Please fill in all required fields (Name, Phone, Email, Service, and Location) to test the service request.';
+            document.getElementById('demoModal').classList.remove('hidden');
+            return;
+          }
+
+          document.getElementById('demoModalMessage').innerHTML =
+            `Thank you, <strong>${name}</strong>. Your simulated <strong>${service}</strong> request for <strong>${location}</strong> has been validated locally.`;
+          document.getElementById('demoModal').classList.remove('hidden');
+          form.reset();
+        });
+      });
+    }
+
+    // ==================== REAL-TIME HEADER SEARCH ====================
+    const searchIndex = [];
+    SERVICE_CATEGORIES.forEach(c => {
+      c.items.forEach(i => searchIndex.push({ type: c.title, title: i.name, desc: i.short, url: `#/${c.id}/${i.slug}` }));
+    });
+    LOCATIONS.forEach(l => searchIndex.push({ type: 'Location', title: `${l.full} — ${l.phone}`, desc: l.badge, url: `#/locations/${l.slug}` }));
+    BLOG_POSTS.forEach(b => searchIndex.push({ type: 'Blog', title: b.title, desc: b.category, url: `#/blog/${b.slug}` }));
+
+    function renderSearchResults(query = '') {
+      const q = query.trim().toLowerCase();
+      const filtered = q
+        ? searchIndex.filter(x => x.title.toLowerCase().includes(q) || x.type.toLowerCase().includes(q) || x.desc.toLowerCase().includes(q))
+        : searchIndex.slice(0, 10);
+
+      const container = document.getElementById('searchResults');
+      if (filtered.length === 0) {
+        container.innerHTML = `<div class="p-6 text-center text-sm text-slate-500">No matching services, locations, or articles found.</div>`;
+        return;
+      }
+      container.innerHTML = filtered.slice(0, 18).map(item => `
+        <a href="${item.url}" class="search-result-link flex items-center justify-between gap-3 px-4 py-3 rounded-xl hover:bg-lightGrey transition">
+          <div>
+            <div class="text-sm font-bold text-navy">${item.title}</div>
+            <div class="text-xs text-slate-500">${item.desc}</div>
+          </div>
+          <span class="text-[11px] font-bold uppercase px-2.5 py-1 rounded-full bg-brandOrange-soft text-brandOrange shrink-0">${item.type}</span>
+        </a>
+      `).join('');
+
+      container.querySelectorAll('.search-result-link').forEach(link => {
+        link.addEventListener('click', () => document.getElementById('searchModal').classList.add('hidden'));
+      });
+    }
+
+    // ==================== INITIALIZATION ====================
+    document.getElementById('year').textContent = new Date().getFullYear();
+    populateMenus();
+    router();
+
+    window.addEventListener('hashchange', router);
+
+    document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+
+    document.getElementById('openSearchBtn').addEventListener('click', () => {
+      document.getElementById('searchModal').classList.remove('hidden');
+      renderSearchResults('');
+      setTimeout(() => document.getElementById('searchInput').focus(), 50);
+    });
+    document.getElementById('closeSearchBtn').addEventListener('click', () => {
+      document.getElementById('searchModal').classList.add('hidden');
+    });
+    document.getElementById('searchInput').addEventListener('input', (e) => renderSearchResults(e.target.value));
+    document.getElementById('searchModal').addEventListener('click', (e) => {
+      if (e.target.id === 'searchModal') document.getElementById('searchModal').classList.add('hidden');
+    });
+    document.getElementById('closeDemoModal').addEventListener('click', () => {
+      document.getElementById('demoModal').classList.add('hidden');
+    });
+  </script>
+</body>
+</html>
